@@ -1660,8 +1660,9 @@ we also are releasing muse glimmer, a 30B agentic model with open weights under 
           detectTimer = setTimeout(renderDetection, 220);
         });
         /* The readout boxes look like fields, so people tap them to type.
-           Land them in the message box, where typing actually happens. */
-        document.getElementById("share-detection").addEventListener("click", () => { shareMessageText.focus(); });
+           Land them in the message box, where typing actually happens,
+           and scroll it into view so the tap visibly does something. */
+        document.getElementById("share-detection").addEventListener("click", () => { shareMessageText.focus(); shareMessageText.scrollIntoView({ block: "center" }); });
         shareForm.addEventListener("submit", async (event) => {
           event.preventDefault();
           if (!(await requireSignin("add"))) return;

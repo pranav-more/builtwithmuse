@@ -37,6 +37,11 @@
       "statusCode": 301
     },
     {
+      "source": "/blog/muse-apple-watch",
+      "destination": "/blog/muse-apple-watch-wear-os",
+      "statusCode": 301
+    },
+    {
       "source": "/workflows/recipe-reel-to-groceries",
       "destination": "/use-cases/recipe-reel-to-groceries",
       "statusCode": 301

@@ -5,6 +5,11 @@
   "cleanUrls": true,
   "redirects": [
     {
+      "source": "/artifacts",
+      "destination": "/workflows",
+      "statusCode": 302
+    },
+    {
       "source": "/(.*)",
       "has": [
         {

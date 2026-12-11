@@ -294,5 +294,28 @@
     "prompt": "Build me an interactive household budget tracker as a web page I can open on my phone. Categories: housing, food, transport, fun, savings.",
     "proof_url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
     "source": "sundog-editorial"
+  },
+  {
+    "slug": "automate-your-youtube-channel-with-muse",
+    "title": "Automate your YouTube channel with Muse",
+    "summary": "Muse acts as your channel's producer: it finds what to upload, writes the script and has WhatToUpload render a voiced, captioned video. You approve each step.",
+    "category": "creators",
+    "problem": "A faceless YouTube channel is three jobs before you ever open YouTube Studio: deciding what to upload, writing a script that holds attention, and turning it into a video with a voice and captions. Disclosure: WhatToUpload is made by the team behind Built with Muse.",
+    "prerequisites": [
+      "A WhatToUpload account with credits",
+      "Browse the web"
+    ],
+    "steps": [
+      "Connect WhatToUpload once. Muse has no form for adding a server, so in any chat ask: \"Build a custom connector to the WhatToUpload MCP server at https://www.whattoupload.com/api/mcp. It is a remote MCP server over streamable HTTP with OAuth sign in.\"",
+      "Muse builds the connector and shows a Connect button, then a dialog noting that Meta does not review custom connectors. Your browser opens WhatToUpload's sign in; sign in and press Allow. No API key is needed.",
+      "Muse lists the six tools (list_video_styles, get_account, write_script, make_video, get_video, list_videos) and reads your account. It saves the connector for future chats; you can disconnect it in Muse Settings.",
+      "Ask Muse, or set a Muse scheduled task, to research the questions people are asking in your niche and propose 3 to 5 video ideas with a reason for each. You pick one.",
+      "Muse writes the script with write_script, then tells you the style and the credit price and waits for your yes.",
+      "After your yes it calls make_video, checks get_video until the render is done, and sends you the finished link with a title, a description and hashtags. You upload it to YouTube yourself."
+    ],
+    "result": "A finished, voiced, captioned Short or video in one of WhatToUpload's 88 styles (Kinetic type, diagram explainers, a news explainer and more), plus a title, description and hashtags ready to paste. Muse does not upload to YouTube; you post it, or use WhatToUpload's own auto posting where it is available. Tested on Muse 16.0 for Mac on December 11, 2026. Approval gates: the idea pick, and the credit price before every render (make_video spends WhatToUpload credits, and the connector tells Muse to get a yes on the price first).",
+    "prompt": "You are the producer for my YouTube channel about [your niche]. Research the questions people are asking about it right now, then propose 3 to 5 video ideas with one line on why each would do well, and wait for me to pick one. Write the script with WhatToUpload's write_script tool and show it to me. Before you call make_video, tell me the style and the credit price and wait for my yes. Then check get_video until the video is done and send me the link with a title, a description and five hashtags. Do not upload anything; I will post it myself.",
+    "proof_url": "https://www.whattoupload.com",
+    "source": "sundog-editorial"
   }
 ]

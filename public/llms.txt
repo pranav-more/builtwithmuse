@@ -59,6 +59,7 @@ Real things people do with Muse, each with the exact prompt to say and the steps
 - [Morning newsletter briefing with Muse](https://builtwithmuse.com/use-cases/newsletter-briefing-with-muse): A short morning briefing of the news you care about.
 - [Instagram research without doomscrolling](https://builtwithmuse.com/use-cases/instagram-without-doomscrolling): Research a topic on Instagram without the endless scroll.
 - [Dinner party planner](https://builtwithmuse.com/use-cases/dinner-party-planner): Plan the menu and the evening.
+- [Automate your YouTube channel with Muse and WhatToUpload](https://builtwithmuse.com/use-cases/automate-youtube-channel-with-muse): Muse picks the idea and writes the script, WhatToUpload renders the video, you approve the idea and the price. WhatToUpload is made by the team behind Built with Muse.
 
 ## Everyday tasks with Muse
 

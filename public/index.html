@@ -13,6 +13,10 @@
     <meta name="description" content="Get a free Muse invite code from the community, share your own, or join the country waitlist. Plus real workflows people run with Meta's Muse." />
     <meta name="google-site-verification" content="LlT9jY1_oQsqZveGYWV_leOyY1_JA7RjeWkDOKkNK6Q" />
     <link rel="canonical" href="https://builtwithmuse.com/" />
+    <link rel="alternate" hreflang="en" href="https://builtwithmuse.com/" />
+    <link rel="alternate" hreflang="ko" href="https://builtwithmuse.com/ko/" />
+    <link rel="alternate" hreflang="pt" href="https://builtwithmuse.com/pt/" />
+    <link rel="alternate" hreflang="x-default" href="https://builtwithmuse.com/" />
     <meta property="og:title" content="Active Muse Invite Codes | Built with Muse" />
     <meta property="og:description" content="Muse is still invite only. Here is where people are finding working codes." />
     <meta property="og:url" content="https://builtwithmuse.com/" />
@@ -682,6 +686,18 @@ form :where(input[type=search])::-webkit-search-decoration { -webkit-appearance:
 /* More text that was set in --blue-deep, found by the contrast audit. */
 :root[data-theme="dark"] .tweet-open, :root[data-theme="dark"] .tweet-prompt summary, :root[data-theme="dark"] .sponsor-slots .slot-cta, :root[data-theme="dark"] .side-all, :root[data-theme="dark"] .side-all b, :root[data-theme="dark"] .side-group a.on, :root[data-theme="dark"] .browse-meta a, :root[data-theme="dark"] .sponsor-tile .k, :root[data-theme="dark"] .pager a:hover, :root[data-theme="dark"] .mini-note a, :root[data-theme="dark"] .submit-card details summary, :root[data-theme="dark"] details > summary { color: #9db8ff; }
 </style>
+    <style>
+      /* Language switcher: jumps between our own translated homepages. */
+      .lang-switch { display: inline-flex; gap: 2px; align-items: center; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: #fff; }
+      .lang-switch a { padding: 6px 10px; border-radius: 999px; color: var(--muted); font-size: 13px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+      .lang-switch a:hover { color: var(--ink); }
+      .lang-switch a[aria-current="true"] { background: var(--tint); color: var(--blue-deep); }
+      @media (max-width: 640px) { .lang-switch { order: 4; } .lang-switch a { padding: 5px 8px; font-size: 12px; } }
+      .lang-banner { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 0 0 16px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--tint); color: var(--ink); font-size: 14px; font-weight: 600; text-align: center; }
+      .lang-banner[hidden] { display: none; }
+      .lang-banner a { color: var(--blue-deep); }
+      .lang-banner button { border: 0; background: none; color: var(--muted); font-size: 16px; cursor: pointer; padding: 2px 6px; }
+    </style>
 </head>
   <body>
     <div class="shell">
@@ -701,7 +717,14 @@ form :where(input[type=search])::-webkit-search-decoration { -webkit-appearance:
         <a class="write-btn" href="/submit">Publish<span class="write-long">&nbsp;a workflow</span></a>
         <div class="account" id="account-area"><button class="button small secondary" type="button" id="account-signin">Sign in</button></div>
       <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
-      </header>
+            <nav class="lang-switch" aria-label="Language">
+        <a href="/" lang="en" aria-current="true">English</a>
+        <a href="/ko/" lang="ko">한국어</a>
+        <a href="/pt/" lang="pt">Português</a>
+      </nav>
+</header>
+      <div class="lang-banner" id="lang-banner" hidden><a id="lang-banner-link" href="/ko/">이 페이지를 한국어로 보기</a><button type="button" id="lang-banner-close" aria-label="Dismiss">✕</button></div>
+
 
       <main>
         <section class="view active" id="view-home">
@@ -1963,5 +1986,25 @@ we also are releasing muse glimmer, a 30B agentic model with open weights under 
     </script>
   <script src="/js/help-widget.js" defer></script>
     <script>(function(){function sync(){var d=document.documentElement.getAttribute("data-theme")==="dark";var m=document.querySelector('meta[name="theme-color"]');if(m){m.setAttribute("content",d?"#0d1b3d":"#ffffff");}var c=document.querySelector('meta[name="color-scheme"]');if(c){c.setAttribute("content",d?"dark":"light");}}document.addEventListener("click",function(e){var b=e.target&&e.target.closest?e.target.closest("#theme-toggle"):null;if(!b){return;}if(document.documentElement.getAttribute("data-theme")==="dark"){document.documentElement.removeAttribute("data-theme");try{localStorage.setItem("bwm-theme","light");}catch(_){}}else{document.documentElement.setAttribute("data-theme","dark");try{localStorage.setItem("bwm-theme","dark");}catch(_){}}sync();});sync();})();</script>
+    <script>
+      /* Language prompt: offer the translated homepage matching the visitor's browser language. Never auto-redirects; shown once. */
+      (function () {
+        try {
+          if (localStorage.getItem("bwm-lang-choice")) return;
+          var lang = (navigator.language || "").toLowerCase();
+          var target = lang.indexOf("ko") === 0 ? { href: "/ko/", text: "이 페이지를 한국어로 보기" } : lang.indexOf("pt") === 0 ? { href: "/pt/", text: "Ver esta página em português" } : null;
+          if (!target) return;
+          var banner = document.getElementById("lang-banner");
+          var link = document.getElementById("lang-banner-link");
+          if (!banner || !link) return;
+          link.href = target.href;
+          link.textContent = target.text;
+          banner.hidden = false;
+          var done = function (choice) { try { localStorage.setItem("bwm-lang-choice", choice); } catch (_) {} banner.hidden = true; };
+          link.addEventListener("click", function () { done(target.href); });
+          document.getElementById("lang-banner-close").addEventListener("click", function () { done("dismissed"); });
+        } catch (_) {}
+      })();
+    </script>
 </body>
 </html>

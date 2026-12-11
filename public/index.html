@@ -16,6 +16,19 @@
     <link rel="alternate" hreflang="en" href="https://builtwithmuse.com/" />
     <link rel="alternate" hreflang="ko" href="https://builtwithmuse.com/ko/" />
     <link rel="alternate" hreflang="pt" href="https://builtwithmuse.com/pt/" />
+    <link rel="alternate" hreflang="es" href="https://builtwithmuse.com/es/" />
+    <link rel="alternate" hreflang="ja" href="https://builtwithmuse.com/ja/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://builtwithmuse.com/zh/" />
+    <link rel="alternate" hreflang="de" href="https://builtwithmuse.com/de/" />
+    <link rel="alternate" hreflang="fr" href="https://builtwithmuse.com/fr/" />
+    <link rel="alternate" hreflang="it" href="https://builtwithmuse.com/it/" />
+    <link rel="alternate" hreflang="ar" href="https://builtwithmuse.com/ar/" />
+    <link rel="alternate" hreflang="nl" href="https://builtwithmuse.com/nl/" />
+    <link rel="alternate" hreflang="no" href="https://builtwithmuse.com/no/" />
+    <link rel="alternate" hreflang="sv" href="https://builtwithmuse.com/sv/" />
+    <link rel="alternate" hreflang="da" href="https://builtwithmuse.com/da/" />
+    <link rel="alternate" hreflang="fi" href="https://builtwithmuse.com/fi/" />
+    <link rel="alternate" hreflang="pl" href="https://builtwithmuse.com/pl/" />
     <link rel="alternate" hreflang="x-default" href="https://builtwithmuse.com/" />
     <meta property="og:title" content="Muse Referral Code: Get One Free (2026) | Built with Muse" />
     <meta property="og:description" content="Muse referral code: get one free from the community pool. Here is where people are finding working codes." />
@@ -639,11 +652,8 @@ form :where(input[type=search])::-webkit-search-decoration { -webkit-appearance:
 </style>
     <style>
       /* Language switcher: jumps between our own translated homepages. */
-      .lang-switch { display: inline-flex; gap: 2px; align-items: center; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: #fff; }
-      .lang-switch a { padding: 6px 10px; border-radius: 999px; color: var(--muted); font-size: 13px; font-weight: 600; text-decoration: none; white-space: nowrap; }
-      .lang-switch a:hover { color: var(--ink); }
-      .lang-switch a[aria-current="true"] { background: var(--tint); color: var(--blue-deep); }
-      @media (max-width: 640px) { .lang-switch { order: 4; } .lang-switch a { padding: 5px 8px; font-size: 12px; } }
+      .lang-switch { border: 1px solid var(--line); border-radius: 999px; padding: 6px 8px; background: #fff; color: var(--ink); font-size: 13px; font-weight: 600; max-width: 132px; cursor: pointer; }
+      @media (max-width: 640px) { .lang-switch { order: 4; } }
       .lang-banner { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 0 0 16px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--tint); color: var(--ink); font-size: 14px; font-weight: 600; text-align: center; }
       .lang-banner[hidden] { display: none; }
       .lang-banner a { color: var(--blue-deep); }
@@ -667,11 +677,24 @@ form :where(input[type=search])::-webkit-search-decoration { -webkit-appearance:
         </nav>
         <a class="write-btn" href="/submit">Publish<span class="write-long">&nbsp;a workflow</span></a>
         <div class="account" id="account-area"><button class="button small secondary" type="button" id="account-signin">Sign in</button></div>
-            <nav class="lang-switch" aria-label="Language">
-        <a href="/" lang="en" aria-current="true">English</a>
-        <a href="/ko/" lang="ko">한국어</a>
-        <a href="/pt/" lang="pt">Português</a>
-      </nav>
+      <select class="lang-switch" aria-label="Language" onchange="if(this.value)window.location.href=this.value;">
+        <option value="/" lang="en" selected>English</option>
+        <option value="/ko/" lang="ko">한국어</option>
+        <option value="/pt/" lang="pt">Português</option>
+        <option value="/es/" lang="es">Español</option>
+        <option value="/ja/" lang="ja">日本語</option>
+        <option value="/zh/" lang="zh">繁體中文</option>
+        <option value="/de/" lang="de">Deutsch</option>
+        <option value="/fr/" lang="fr">Français</option>
+        <option value="/it/" lang="it">Italiano</option>
+        <option value="/ar/" lang="ar">العربية</option>
+        <option value="/nl/" lang="nl">Nederlands</option>
+        <option value="/no/" lang="no">Norsk</option>
+        <option value="/sv/" lang="sv">Svenska</option>
+        <option value="/da/" lang="da">Dansk</option>
+        <option value="/fi/" lang="fi">Suomi</option>
+        <option value="/pl/" lang="pl">Polski</option>
+      </select>
       </header>
       <div class="lang-banner" id="lang-banner" hidden><a id="lang-banner-link" href="/ko/">이 페이지를 한국어로 보기</a><button type="button" id="lang-banner-close" aria-label="Dismiss">✕</button></div>
 
@@ -1966,7 +1989,10 @@ we also are releasing muse glimmer, a 30B agentic model with open weights under 
         try {
           if (localStorage.getItem("bwm-lang-choice")) return;
           var lang = (navigator.language || "").toLowerCase();
-          var target = lang.indexOf("ko") === 0 ? { href: "/ko/", text: "이 페이지를 한국어로 보기" } : lang.indexOf("pt") === 0 ? { href: "/pt/", text: "Ver esta página em português" } : null;
+          var targets = { ko: { href: "/ko/", text: "이 페이지를 한국어로 보기" }, pt: { href: "/pt/", text: "Ver esta página em português" }, es: { href: "/es/", text: "Ver esta página en español" }, ja: { href: "/ja/", text: "このページを日本語で見る" }, zh: { href: "/zh/", text: "以繁體中文查看此頁面" }, de: { href: "/de/", text: "Diese Seite auf Deutsch ansehen" }, fr: { href: "/fr/", text: "Voir cette page en français" }, it: { href: "/it/", text: "Visualizza questa pagina in italiano" }, ar: { href: "/ar/", text: "عرض هذه الصفحة بالعربية" }, nl: { href: "/nl/", text: "Bekijk deze pagina in het Nederlands" }, no: { href: "/no/", text: "Vis denne siden på norsk" }, sv: { href: "/sv/", text: "Visa den här sidan på svenska" }, da: { href: "/da/", text: "Se denne side på dansk" }, fi: { href: "/fi/", text: "Näytä tämä sivu suomeksi" }, pl: { href: "/pl/", text: "Zobacz tę stronę po polsku" } };
+          var code = lang.split("-")[0];
+          if (code === "nb" || code === "nn") code = "no";
+          var target = targets[code] || null;
           if (!target) return;
           var banner = document.getElementById("lang-banner");
           var link = document.getElementById("lang-banner-link");

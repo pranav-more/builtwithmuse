@@ -30,6 +30,10 @@
     <link rel="alternate" hreflang="da" href="https://builtwithmuse.com/da/" />
     <link rel="alternate" hreflang="fi" href="https://builtwithmuse.com/fi/" />
     <link rel="alternate" hreflang="pl" href="https://builtwithmuse.com/pl/" />
+    <link rel="alternate" hreflang="hu" href="https://builtwithmuse.com/hu/" />
+    <link rel="alternate" hreflang="sk" href="https://builtwithmuse.com/sk/" />
+    <link rel="alternate" hreflang="cs" href="https://builtwithmuse.com/cs/" />
+    <link rel="alternate" hreflang="el" href="https://builtwithmuse.com/el/" />
     <link rel="alternate" hreflang="x-default" href="https://builtwithmuse.com/" />
     <meta property="og:title" content="Muse Referral Code: Get One Free (2026) | Built with Muse" />
     <meta property="og:description" content="Muse referral code: get one free from the community pool. Here is where people are finding working codes." />
@@ -695,6 +699,10 @@ form :where(input[type=search])::-webkit-search-decoration { -webkit-appearance:
         <option value="/da/" lang="da">Dansk</option>
         <option value="/fi/" lang="fi">Suomi</option>
         <option value="/pl/" lang="pl">Polski</option>
+        <option value="/hu/" lang="hu">Magyar</option>
+        <option value="/sk/" lang="sk">Slovenčina</option>
+        <option value="/cs/" lang="cs">Čeština</option>
+        <option value="/el/" lang="el">Ελληνικά</option>
       </select>
       </header>
       <div class="lang-banner" id="lang-banner" hidden><a id="lang-banner-link" href="/ko/">이 페이지를 한국어로 보기</a><button type="button" id="lang-banner-close" aria-label="Dismiss">✕</button></div>
@@ -1993,7 +2001,7 @@ we also are releasing muse glimmer, a 30B agentic model with open weights under 
         try {
           if (localStorage.getItem("bwm-lang-choice")) return;
           var lang = (navigator.language || "").toLowerCase();
-          var targets = { ko: { href: "/ko/", text: "이 페이지를 한국어로 보기" }, pt: { href: "/pt/", text: "Ver esta página em português" }, es: { href: "/es/", text: "Ver esta página en español" }, ja: { href: "/ja/", text: "このページを日本語で見る" }, zh: { href: "/zh/", text: "以繁體中文查看此頁面" }, de: { href: "/de/", text: "Diese Seite auf Deutsch ansehen" }, fr: { href: "/fr/", text: "Voir cette page en français" }, it: { href: "/it/", text: "Visualizza questa pagina in italiano" }, ar: { href: "/ar/", text: "عرض هذه الصفحة بالعربية" }, nl: { href: "/nl/", text: "Bekijk deze pagina in het Nederlands" }, no: { href: "/no/", text: "Vis denne siden på norsk" }, sv: { href: "/sv/", text: "Visa den här sidan på svenska" }, da: { href: "/da/", text: "Se denne side på dansk" }, fi: { href: "/fi/", text: "Näytä tämä sivu suomeksi" }, pl: { href: "/pl/", text: "Zobacz tę stronę po polsku" } };
+          var targets = { ko: { href: "/ko/", text: "이 페이지를 한국어로 보기" }, pt: { href: "/pt/", text: "Ver esta página em português" }, es: { href: "/es/", text: "Ver esta página en español" }, ja: { href: "/ja/", text: "このページを日本語で見る" }, zh: { href: "/zh/", text: "以繁體中文查看此頁面" }, de: { href: "/de/", text: "Diese Seite auf Deutsch ansehen" }, fr: { href: "/fr/", text: "Voir cette page en français" }, it: { href: "/it/", text: "Visualizza questa pagina in italiano" }, ar: { href: "/ar/", text: "عرض هذه الصفحة بالعربية" }, nl: { href: "/nl/", text: "Bekijk deze pagina in het Nederlands" }, no: { href: "/no/", text: "Vis denne siden på norsk" }, sv: { href: "/sv/", text: "Visa den här sidan på svenska" }, da: { href: "/da/", text: "Se denne side på dansk" }, fi: { href: "/fi/", text: "Näytä tämä sivu suomeksi" }, pl: { href: "/pl/", text: "Zobacz tę stronę po polsku" }, hi: { href: "/hi/", text: "इस पृष्ठ को हिंदी में देखें" }, hu: { href: "/hu/", text: "Az oldal megtekintése magyar nyelven" }, sk: { href: "/sk/", text: "Zobraziť túto stránku v slovenčine" }, cs: { href: "/cs/", text: "Zobrazit tuto stránku v češtině" }, el: { href: "/el/", text: "Προβολή αυτής της σελίδας στα Ελληνικά" } };
           var code = lang.split("-")[0];
           if (code === "nb" || code === "nn") code = "no";
           var target = targets[code] || null;

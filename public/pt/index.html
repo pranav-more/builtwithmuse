@@ -16,6 +16,19 @@
     <link rel="alternate" hreflang="en" href="https://builtwithmuse.com/" />
     <link rel="alternate" hreflang="ko" href="https://builtwithmuse.com/ko/" />
     <link rel="alternate" hreflang="pt" href="https://builtwithmuse.com/pt/" />
+    <link rel="alternate" hreflang="es" href="https://builtwithmuse.com/es/" />
+    <link rel="alternate" hreflang="ja" href="https://builtwithmuse.com/ja/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://builtwithmuse.com/zh/" />
+    <link rel="alternate" hreflang="de" href="https://builtwithmuse.com/de/" />
+    <link rel="alternate" hreflang="fr" href="https://builtwithmuse.com/fr/" />
+    <link rel="alternate" hreflang="it" href="https://builtwithmuse.com/it/" />
+    <link rel="alternate" hreflang="ar" href="https://builtwithmuse.com/ar/" />
+    <link rel="alternate" hreflang="nl" href="https://builtwithmuse.com/nl/" />
+    <link rel="alternate" hreflang="no" href="https://builtwithmuse.com/no/" />
+    <link rel="alternate" hreflang="sv" href="https://builtwithmuse.com/sv/" />
+    <link rel="alternate" hreflang="da" href="https://builtwithmuse.com/da/" />
+    <link rel="alternate" hreflang="fi" href="https://builtwithmuse.com/fi/" />
+    <link rel="alternate" hreflang="pl" href="https://builtwithmuse.com/pl/" />
     <link rel="alternate" hreflang="x-default" href="https://builtwithmuse.com/" />
     <meta property="og:title" content="Código de indicação Muse: pegue um grátis (2026) | Built with Muse" />
     <meta property="og:description" content="Código de indicação Muse: pegue um grátis no pool da comunidade. É aqui que as pessoas encontram códigos que funcionam." />
@@ -640,11 +653,8 @@ form :where(input[type=search])::-webkit-search-decoration { -webkit-appearance:
 <script data-grow-initializer="">!(function(){window.growMe||((window.growMe=function(e){window.growMe._.push(e);}),(window.growMe._=[]));var e=document.createElement("script");(e.type="text/javascript"),(e.src="https://faves.grow.me/main.js"),(e.defer=!0),e.setAttribute("data-grow-faves-site-id","U2l0ZTo1OGJjZjk4NS1jM2YzLTRhYjctODNkZS1jNjVjOGMxOGQ0YWY=");var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t);})();</script>
     <style>
       /* Language switcher: jumps between our own translated homepages. */
-      .lang-switch { display: inline-flex; gap: 2px; align-items: center; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: #fff; }
-      .lang-switch a { padding: 6px 10px; border-radius: 999px; color: var(--muted); font-size: 13px; font-weight: 600; text-decoration: none; white-space: nowrap; }
-      .lang-switch a:hover { color: var(--ink); }
-      .lang-switch a[aria-current="true"] { background: var(--tint); color: var(--blue-deep); }
-      @media (max-width: 640px) { .lang-switch { order: 4; } .lang-switch a { padding: 5px 8px; font-size: 12px; } }
+      .lang-switch { border: 1px solid var(--line); border-radius: 999px; padding: 6px 8px; background: #fff; color: var(--ink); font-size: 13px; font-weight: 600; max-width: 132px; cursor: pointer; }
+      @media (max-width: 640px) { .lang-switch { order: 4; } }
       .lang-banner { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 0 0 16px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--tint); color: var(--ink); font-size: 14px; font-weight: 600; text-align: center; }
       .lang-banner[hidden] { display: none; }
       .lang-banner a { color: var(--blue-deep); }
@@ -666,11 +676,24 @@ form :where(input[type=search])::-webkit-search-decoration { -webkit-appearance:
         </nav>
         <a class="write-btn" href="/submit">Publicar<span class="write-long">&nbsp;um workflow</span></a>
         <div class="account" id="account-area"><button class="button small secondary" type="button" id="account-signin">Entrar</button></div>
-            <nav class="lang-switch" aria-label="Idioma">
-        <a href="/" lang="en">English</a>
-        <a href="/ko/" lang="ko">한국어</a>
-        <a href="/pt/" lang="pt" aria-current="true">Português</a>
-      </nav>
+      <select class="lang-switch" aria-label="Idioma" onchange="if(this.value)window.location.href=this.value;">
+        <option value="/" lang="en">English</option>
+        <option value="/ko/" lang="ko">한국어</option>
+        <option value="/pt/" lang="pt" selected>Português</option>
+        <option value="/es/" lang="es">Español</option>
+        <option value="/ja/" lang="ja">日本語</option>
+        <option value="/zh/" lang="zh">繁體中文</option>
+        <option value="/de/" lang="de">Deutsch</option>
+        <option value="/fr/" lang="fr">Français</option>
+        <option value="/it/" lang="it">Italiano</option>
+        <option value="/ar/" lang="ar">العربية</option>
+        <option value="/nl/" lang="nl">Nederlands</option>
+        <option value="/no/" lang="no">Norsk</option>
+        <option value="/sv/" lang="sv">Svenska</option>
+        <option value="/da/" lang="da">Dansk</option>
+        <option value="/fi/" lang="fi">Suomi</option>
+        <option value="/pl/" lang="pl">Polski</option>
+      </select>
 </header>
 
       <main>

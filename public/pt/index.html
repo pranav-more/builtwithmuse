@@ -1162,6 +1162,7 @@ we also are releasing muse glimmer, a 30B agentic model with open weights under 
         };
 
         function openSignin(context) {
+          trackEvent("signin_shown");
           pendingAfterSignin = context;
           const copy = document.getElementById("signin-copy");
           if (copy) copy.textContent = SIGNIN_COPY[context] || SIGNIN_COPY.claim;
@@ -1209,6 +1210,7 @@ we also are releasing muse glimmer, a 30B agentic model with open weights under 
             const d = await r.json().catch(() => ({}));
             if (!r.ok || !d.ok || !d.signedIn) throw new Error(d.error || "signin_failed");
             await refreshAuth();
+            trackEvent("signin_success");
             hideSigninModal();
             if (status) status.textContent = "";
             const next = pendingAfterSignin;
@@ -1270,6 +1272,7 @@ we also are releasing muse glimmer, a 30B agentic model with open weights under 
           });
         }
         function showSigninModal() {
+          trackEvent("signin_modal_shown");
           initModalGoogleButton();
           const copy = document.getElementById("signin-modal-copy");
           if (copy) {

@@ -393,6 +393,16 @@ The country guides in the language people search in. Each one is the local versi
 - [Kan Muse bestille prøvekjøring hos Polestar?](https://builtwithmuse.com/blog/no/kan-muse-bestille-provekjoring-hos-polestar): Polestar ble første bilpartner med kobling til Muse 11. desember 2026 i Norge, Sverige, Danmark og Storbritannia. Slik bestiller du prøvekjøring.
 - [Kan Muse booke en prøvekørsel hos Polestar?](https://builtwithmuse.com/blog/da/kan-muse-booke-en-provekorelse-hos-polestar): Polestar blev den første bilpartner som connector til Muse den 11. december 2026 i Danmark, Sverige, Norge og Storbritannien. Se hvordan du booker en prøvekørsel.
 - [香港邊個先係真 Muse？同名 App 同假認證點分？](https://builtwithmuse.com/blog/zh/muse-hong-kong-real-app-check): 真 Muse 嘅開發商係 Meta Platforms, Inc.，副題係你的個人 AI 代理；2026年12月11日晚香港免費榜第二位嘅同名 App 開發商係 TOPMUSE PTE. LTD.，唔係 Meta 出品。下載前認明開發商，唔好做任何香港區額外戶口認證。
+- [香港 Muse 邀請碼點兌換？48小時同10億符元點計？](https://builtwithmuse.com/blog/zh/muse-hong-kong-invite-code): 香港 Muse 邀請碼要在加入後48小時內到官方設定兌換，據報道雙方各得10億符元。講清楚入口、爆額、失敗檢查和淘寶代邀風險，唔好買碼。
+- [香港 Muse 收費幾多？免費版夠唔夠，網頁版點解平過手機版？](https://builtwithmuse.com/blog/zh/muse-hong-kong-pricing): 香港 Muse 免費版夠大部分日常使用。Power 網頁版每月128港元，Maximum 每月628港元，網頁版平過手機版。講清楚額外符元分歧和取消方法。
+- [香港 Muse 私隱點設定？AI訓練、IG自動連結同權限點關？](https://builtwithmuse.com/blog/zh/muse-hong-kong-privacy-settings): 香港 Muse 私隱設定逐項拆解：AI 訓練開關預設開啟同追溯效力、IG 自動連結點取消、Gmail 唯讀、一律詢問、記憶同重置分別，同每個開關做唔到嘅事。
+- [香港 Muse WhatsApp 點連接？會唔會睇到其他對話，點斷開？](https://builtwithmuse.com/blog/zh/muse-hong-kong-whatsapp): 香港 Muse 連接 WhatsApp 全拆解：掃碼同圖標兩條路線點核實、佢只睇到自己對話嘅官方講法、轉寄風險、點樣斷開，同刪除對話點解唔等於清除記憶。
+- [香港 Muse 八個合作夥伴邊個真係連到？未開通又可以點做？](https://builtwithmuse.com/blog/zh/muse-hong-kong-partners-status): 2026年12月12日核對香港 Muse 八個合作夥伴狀態。公開測試只確認 Klook 連接到，其餘七個分階段推出，Agoda 講法有衝突，未開通時可用瀏覽器搜尋比較。
+- [香港點用 Muse 經 Klook 訂旅行體驗？付款同取消要留意咩？](https://builtwithmuse.com/blog/zh/muse-klook-hong-kong-travel): 香港用戶用 Muse 經 Klook 搜尋比較旅行體驗，日本滑雪同家庭旅行提示點寫，取消改期點問，建立訂單後去 Klook 付款頁核對憑證、姓名、貨幣同退款。
+- [聖誕點用 Muse 搵餐廳、取票同叫外賣？OpenRice、THE GULU、Keeta現況點？](https://builtwithmuse.com/blog/zh/muse-hong-kong-christmas-dining): 聖誕訂枱、排隊取票同叫外賣點用 Muse？OpenRice、THE GULU同Keeta已公布但未喺實測連接到，教你用瀏覽器比較、寫提示詞，再返原有應用程式確認訂金同取消條款。
+- [香港邊啲 AI 官方用得？Muse、Gemini、ChatGPT、Claude點揀？](https://builtwithmuse.com/blog/zh/muse-hong-kong-ai-choice): 截至2026年12月11日核對，Muse、Gemini消費者版、Copilot同Perplexity喺香港可以用，ChatGPT同Claude第一方服務唔正式支援香港。按寫作、研究、程式、製圖同本地辦事逐項分工，連免費同收費講清楚。
+- [香港 Muse 定 Gemini 好？邊個啱辦事，邊個啱寫作同研究？](https://builtwithmuse.com/blog/zh/muse-vs-gemini-hong-kong): Muse同Gemini喺2026年都正式供應香港消費者，都有免費版。寫作、研究、製圖揀Gemini，訂餐、排隊、追蹤同跟進揀Muse。逐項比較廣東話、代辦能力、私隱同價格，連兩個一齊用嘅分工。
+- [香港打工仔點用 Muse 處理電郵同日曆？連收件匣定用 Muse Mail 安全啲？](https://builtwithmuse.com/blog/zh/muse-hong-kong-email-calendar-work): 香港打工仔用 Muse 做會議摘要、電郵潤飾同合約解讀，連成個收件匣定用 Muse Mail 轉寄安全啲？講清唯讀權限、寄出審批、公司秘密界線同 Outlook 未證實狀態。
 - [Muse Is Now in Facebook and Messenger Chats](https://builtwithmuse.com/blog/muse-in-facebook-and-messenger-chats.html): Yes, Muse is now inside your chats on Facebook and Messenger from December 9, 2026. How to use it, what it can do, which countries get it, and what is still rolling out.
 
 ## Muse blog

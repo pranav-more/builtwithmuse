@@ -392,6 +392,7 @@ The country guides in the language people search in. Each one is the local versi
 - [Kan Muse boka en provkörning hos Polestar?](https://builtwithmuse.com/blog/sv/kan-muse-boka-en-provkorning-hos-polestar): Polestar blev den 11 december 2026 den första bilpartnern med en koppling till Muse i Sverige, Norge, Danmark och Storbritannien.
 - [Kan Muse bestille prøvekjøring hos Polestar?](https://builtwithmuse.com/blog/no/kan-muse-bestille-provekjoring-hos-polestar): Polestar ble første bilpartner med kobling til Muse 11. desember 2026 i Norge, Sverige, Danmark og Storbritannia. Slik bestiller du prøvekjøring.
 - [Kan Muse booke en prøvekørsel hos Polestar?](https://builtwithmuse.com/blog/da/kan-muse-booke-en-provekorelse-hos-polestar): Polestar blev den første bilpartner som connector til Muse den 11. december 2026 i Danmark, Sverige, Norge og Storbritannien. Se hvordan du booker en prøvekørsel.
+- [香港邊個先係真 Muse？同名 App 同假認證點分？](https://builtwithmuse.com/blog/zh/muse-hong-kong-real-app-check): 真 Muse 嘅開發商係 Meta Platforms, Inc.，副題係你的個人 AI 代理；2026年12月11日晚香港免費榜第二位嘅同名 App 開發商係 TOPMUSE PTE. LTD.，唔係 Meta 出品。下載前認明開發商，唔好做任何香港區額外戶口認證。
 - [Muse Is Now in Facebook and Messenger Chats](https://builtwithmuse.com/blog/muse-in-facebook-and-messenger-chats.html): Yes, Muse is now inside your chats on Facebook and Messenger from December 9, 2026. How to use it, what it can do, which countries get it, and what is still rolling out.
 
 ## Muse blog

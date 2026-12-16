@@ -408,6 +408,10 @@ The country guides in the language people search in. Each one is the local versi
 - [香港打工仔點用 Muse 處理電郵同日曆？連收件匣定用 Muse Mail 安全啲？](https://builtwithmuse.com/blog/zh/muse-hong-kong-email-calendar-work): 香港打工仔用 Muse 做會議摘要、電郵潤飾同合約解讀，連成個收件匣定用 Muse Mail 轉寄安全啲？講清唯讀權限、寄出審批、公司秘密界線同 Outlook 未證實狀態。
 - [Muse Is Now in Facebook and Messenger Chats](https://builtwithmuse.com/blog/muse-in-facebook-and-messenger-chats.html): Yes, Muse is now inside your chats on Facebook and Messenger from December 9, 2026. How to use it, what it can do, which countries get it, and what is still rolling out.
 
+- [Muse에서 카카오페이로 결제할 수 있나요?](https://builtwithmuse.com/blog/ko/muse-kakao-pay-korea)
+- [Can You Order sweetgreen With Muse?](https://builtwithmuse.com/blog/can-you-order-sweetgreen-with-muse)
+- [O Muse para pequenas empresas chegou ao Brasil?](https://builtwithmuse.com/blog/pt/muse-para-pequenas-empresas-brasil)
+
 ## Muse blog
 - [Muse blog](https://builtwithmuse.com/blog): Short guides about Muse, invite codes and how the community pool works.
 

@@ -1,6 +1,6 @@
 // Counts this page load for the retention numbers in /admin. The server
 // keeps one row per anonymous device per day, so repeat loads cost nothing.
-fetch("/api/session", { method: "POST", credentials: "same-origin" }).catch(function () {});
+try { var _sd = new Date().toISOString().slice(0, 10); if (localStorage.getItem("bwm_visit_day") !== _sd) { localStorage.setItem("bwm_visit_day", _sd); fetch("/api/session", { method: "POST", credentials: "same-origin" }).catch(function () {}); } } catch (e) { fetch("/api/session", { method: "POST", credentials: "same-origin" }).catch(function () {}); }
 
 // Clicks toward /sponsor from this page, for the sponsor funnel in /admin.
 document.addEventListener("click", function (e) {

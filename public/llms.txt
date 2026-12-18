@@ -412,6 +412,7 @@ The country guides in the language people search in. Each one is the local versi
 - [Muse에서 카카오페이로 결제할 수 있나요?](https://builtwithmuse.com/blog/ko/muse-kakao-pay-korea)
 - [Can You Order sweetgreen With Muse?](https://builtwithmuse.com/blog/can-you-order-sweetgreen-with-muse)
 - [O Muse para pequenas empresas chegou ao Brasil?](https://builtwithmuse.com/blog/pt/muse-para-pequenas-empresas-brasil)
+- [O Muse já fala português por voz no Brasil? Voz, avatar e Nubank (2026)](https://builtwithmuse.com/blog/pt/muse-voz-portugues-brasil-nubank)
 
 ## Muse blog
 - [Muse blog](https://builtwithmuse.com/blog): Short guides about Muse, invite codes and how the community pool works.

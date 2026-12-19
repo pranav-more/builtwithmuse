@@ -436,3 +436,4 @@ Spanish language versions of the country, invite and availability guides.
 
 - [About Built with Muse](https://builtwithmuse.com/about): What the project is. Independent community project. Not affiliated with or endorsed by Meta.
 - [What this site collects, and what it never does.](https://builtwithmuse.com/privacy): What Built with Muse records when you take or add an invite code or join the waitlist, why, and what it never does with it.
+- [Will India Make Meta Let Rival AI Agents Back on WhatsApp?](https://builtwithmuse.com/blog/will-india-make-meta-let-rival-ai-agents-back-on-whatsapp): India will call Meta to explain why rival AI agents were barred from WhatsApp, IT Minister Ashwini Vaishnaw said on December 18, 2026, two days after Muse launched in India. No order, deadline or formal investigation has been announced yet.

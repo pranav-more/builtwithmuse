@@ -242,6 +242,14 @@
       .brainlee-card h2 { margin: 0; font-size: clamp(24px, 2.6vw, 30px); font-weight: 900; letter-spacing: -0.02em; line-height: 1.12; }
       .brainlee-card p { margin: 0; color: var(--muted); font-size: 15.5px; line-height: 1.55; max-width: 42ch; }
       .brainlee-card .brainlee-cta { margin-top: auto; align-self: flex-start; }
+      .brainlee-flow { display: flex; align-items: center; gap: 7px; margin: 8px 0 4px; }
+      .brainlee-node { display: flex; flex-direction: column; align-items: center; gap: 3px; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 8px 7px 6px; flex: none; }
+      .brainlee-node img { width: 32px; height: 32px; object-fit: contain; display: block; }
+      .brainlee-node span { font-size: 10px; font-weight: 700; color: var(--muted); line-height: 1; white-space: nowrap; }
+      .brainlee-arrow { color: var(--muted); font-weight: 900; font-size: 15px; flex: none; }
+      .brainlee-ais { display: flex; gap: 5px; flex: none; }
+      .brainlee-ai { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 6px; display: grid; place-items: center; }
+      .brainlee-ai img { width: 21px; height: 21px; object-fit: contain; display: block; }
       .home-card.compact { padding: 22px 22px; }
       .home-card.compact h2 { font-size: 28px; }
       .home-card.compact .lead { font-size: 15px; margin-bottom: 4px; }
@@ -556,6 +564,14 @@ body { background-image: none; }
       .mini-steps.three { margin-top: 10px; gap: 14px; }
       .pool-stats { padding-top: 22px; }
       .brainlee-card .brainlee-cta { width: 100%; }
+      .brainlee-flow { gap: 5px; }
+      .brainlee-node { padding: 6px 5px 5px; border-radius: 12px; }
+      .brainlee-node img { width: 25px; height: 25px; }
+      .brainlee-node span { font-size: 9px; }
+      .brainlee-arrow { font-size: 12px; }
+      .brainlee-ais { gap: 4px; }
+      .brainlee-ai { padding: 5px; border-radius: 10px; }
+      .brainlee-ai img { width: 17px; height: 17px; }
       .home-card.compact .lead { margin-bottom: 12px; }
       #pool-section { display: none !important; }
       .share-row { display: flex; gap: 18px; align-items: center; justify-content: space-between; }
@@ -718,6 +734,18 @@ form :where(input[type=search])::-webkit-search-decoration { -webkit-appearance:
               <section class="brainlee-card" aria-labelledby="brainlee-h2">
                 <h2 id="brainlee-h2">Brainlee AI. Own your memory.</h2>
                 <p>Your memory and chats stay in your own Google Drive, so every AI knows you from day one.</p>
+                <div class="brainlee-flow" role="img" aria-label="Brainlee AI saves your memory to Google Drive, and ChatGPT, Claude, Muse and Grok can all use it">
+                  <div class="brainlee-node"><img src="/brainlee/vault.svg" alt="Brainlee AI logo" width="32" height="32" loading="lazy" /><span>Brainlee AI</span></div>
+                  <div class="brainlee-arrow" aria-hidden="true">&#8594;</div>
+                  <div class="brainlee-node"><img src="/brainlee/drive.svg" alt="Google Drive logo" width="32" height="32" loading="lazy" /><span>Drive</span></div>
+                  <div class="brainlee-arrow" aria-hidden="true">&#8594;</div>
+                  <div class="brainlee-ais">
+                    <div class="brainlee-ai"><img src="/brainlee/chatgpt.svg" alt="ChatGPT logo" title="ChatGPT" width="21" height="21" loading="lazy" /></div>
+                    <div class="brainlee-ai"><img src="/brainlee/claude.svg" alt="Claude logo" title="Claude" width="21" height="21" loading="lazy" /></div>
+                    <div class="brainlee-ai"><img src="/brainlee/muse.svg" alt="Muse logo" title="Muse" width="21" height="21" loading="lazy" /></div>
+                    <div class="brainlee-ai"><img src="/brainlee/grok.svg" alt="Grok logo" title="Grok" width="21" height="21" loading="lazy" /></div>
+                  </div>
+                </div>
                 <a class="button brainlee-cta" href="https://brainleeai.com/?utm_source=builtwithmuse&amp;utm_medium=banner&amp;utm_campaign=home_brainlee" target="_blank" rel="noopener">Try Brainlee AI</a>
               </section>
             </div>

@@ -197,6 +197,9 @@
             <div class="box">
               <h2>Sponsors <span>clicks on the homepage slots &middot; <a href="#" id="open-sponsors">funnel, leads and every sponsor</a></span></h2>
               <div class="tablewrap"><table id="sponsors"><thead><tr><th>Slot</th><th>Sponsor</th><th>Clicks</th><th>Last 24h</th><th>Last 7 days</th><th>Unique visitors</th><th>Last click</th></tr></thead><tbody><tr><td colspan="7" class="muted">Loading.</td></tr></tbody></table></div>
+              <h2 style="margin-top:18px">Daily clicks <span>per slot, last 14 days, newest first</span></h2>
+              <div class="tablewrap"><table id="sponsors-daily"><thead><tr><th>Day</th><th>Slot 1</th><th>Slot 2</th><th>Slot 3</th><th>Slot 4</th><th>Total</th></tr></thead><tbody><tr><td colspan="6" class="muted">Loading.</td></tr></tbody></table></div>
+              <p class="muted" style="margin-top:10px;font-size:12px">Clicks are counted per slot. Brainlee AI has been in slot 2 since 25 Dec 2026. Earlier slot 2 clicks and the slot totals above include earlier occupants.</p>
             </div>
             <div class="box">
               <h2>Latest activity <span>most recent 40 events</span></h2>
@@ -436,11 +439,34 @@
         });
         $("open-sponsors").addEventListener("click", (e) => { e.preventDefault(); document.querySelector('[data-tab="sponsors"]').click(); });
 
+        function sponsorDailyRows(daily, today) {
+          const byDay = {};
+          (daily || []).forEach((r) => {
+            const day = String(r.day).slice(0, 10);
+            if (!byDay[day]) byDay[day] = [0, 0, 0, 0];
+            const i = Number(r.slot) - 1;
+            if (i >= 0 && i < 4) byDay[day][i] += Number(r.n) || 0;
+          });
+          const rows = [];
+          const end = new Date(today + "T00:00:00Z");
+          for (let k = 0; k < 14; k++) {
+            const d = new Date(end.getTime() - k * 86400000);
+            const day = d.toISOString().slice(0, 10);
+            const counts = byDay[day] || [0, 0, 0, 0];
+            rows.push({ day, counts, total: counts.reduce((t, n) => t + n, 0) });
+          }
+          return rows;
+        }
         async function loadSponsors() {
           try {
             const d = await api("/api/admin/sponsors");
             $("sponsors").querySelector("tbody").innerHTML = d.slots.map((s) => `<tr><td>#${s.slot}</td><td>${s.name ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>` : '<span class="muted">Open slot</span>'}</td><td><b>${esc(s.total)}</b></td><td>${esc(s.today)}</td><td>${esc(s.week)}</td><td>${esc(s.visitors)}</td><td class="muted">${s.last_click ? esc(when(s.last_click)) : "never"}</td></tr>`).join("");
-          } catch (_) { $("sponsors").querySelector("tbody").innerHTML = '<tr><td colspan="7" class="muted">Could not load sponsor clicks.</td></tr>'; }
+            const names = [1, 2, 3, 4].map((n) => { const s = d.slots.find((x) => x.slot === n); return "Slot " + n + (s && s.name ? " " + s.name : " open"); });
+            $("sponsors-daily").querySelector("thead tr").innerHTML = "<th>Day</th>" + names.map((n) => `<th>${esc(n)}</th>`).join("") + "<th>Total</th>";
+            const now = new Date();
+            const today = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0");
+            $("sponsors-daily").querySelector("tbody").innerHTML = sponsorDailyRows(d.daily, today).map((r) => `<tr><td>${esc(r.day)}</td>${r.counts.map((n) => `<td>${n ? "<b>" + n + "</b>" : '<span class="muted">0</span>'}</td>`).join("")}<td><b>${r.total}</b></td></tr>`).join("");
+          } catch (_) { $("sponsors").querySelector("tbody").innerHTML = '<tr><td colspan="7" class="muted">Could not load sponsor clicks.</td></tr>'; $("sponsors-daily").querySelector("tbody").innerHTML = '<tr><td colspan="6" class="muted">Could not load daily clicks.</td></tr>'; }
         }
         const KIND_LABEL = { help: "Help", feedback: "Feedback", feature: "Feature request" };
         async function loadInbox() {
